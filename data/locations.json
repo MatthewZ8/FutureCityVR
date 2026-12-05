@@ -1,0 +1,205 @@
+{
+  "title": "FutureCity Toronto 2040",
+  "subtitle": "Stand in places you know - then see them under Toronto's net zero plan",
+  "nowYear": 2026,
+  "futureYear": 2040,
+  "locations": [
+    {
+      "id": "nathan-phillips-square",
+      "name": "Nathan Phillips Square",
+      "summary": "City Hall's front yard, the city's main gathering place",
+      "placeholder": "parking",
+      "startYaw": 18,
+      "credit": {
+        "photo": "Stig Nygaard, CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Toronto_City_Hall_Square_360%C2%B0_(42125749800).jpg"
+      },
+      "now": {
+        "image": "assets/panoramas/nathan-phillips-square-now.jpg",
+        "caption": "Today: a huge open plaza of concrete paving. Great for events, but hot and shadeless on summer days."
+      },
+      "future": {
+        "image": "assets/panoramas/nathan-phillips-square-2040.jpg",
+        "caption": "2040 concept: the square becomes a cool, green, solar-powered park in line with TransformTO, the city's net zero by 2040 strategy."
+      },
+      "hotspots": [
+        {
+          "era": "both", "category": "nature", "yaw": -12, "pitch": 14,
+          "title": "Podium green roof",
+          "text": "The roof of City Hall's podium has been a public green roof since the square's renewal around 2010. Toronto was the first city in North America to require green roofs on large new buildings (2009 bylaw).",
+          "stat": "Green roofs: required on new buildings since 2010"
+        },
+        {
+          "era": "now", "category": "issue", "yaw": 20, "pitch": -25,
+          "title": "Heat island",
+          "text": "Dark, hard paving soaks up the sun and gives it back as heat. Heat waves are getting longer in Toronto, and open plazas like this get much hotter than nearby parks.",
+          "stat": "Paved plazas run hotter than shaded parks"
+        },
+        {
+          "era": "future", "category": "nature", "yaw": 51, "pitch": 31,
+          "title": "Shade trees and lawns",
+          "text": "Concept: part of the paving becomes lawn under large shade trees, so the square stays usable on the hottest days and still hosts events.",
+          "stat": "City goal: 40% tree canopy"
+        },
+        {
+          "era": "future", "category": "water", "yaw": 58, "pitch": -16,
+          "title": "Rain garden",
+          "text": "Concept: planted beds soak up storm water instead of sending it to the sewers. Less runoff means fewer basement floods and cleaner water reaching Lake Ontario.",
+          "stat": "Green streets and rain gardens slow storm runoff"
+        },
+        {
+          "era": "future", "category": "energy", "yaw": 88, "pitch": 11,
+          "title": "Solar canopies",
+          "text": "Concept: shade structures along the square carry solar panels, and nearby roofs add more. Public buildings lead the way to the net zero 2040 target.",
+          "stat": "TransformTO: net zero emissions by 2040"
+        },
+        {
+          "era": "both", "category": "info", "yaw": 108, "pitch": 24,
+          "title": "Old City Hall",
+          "text": "The 1899 Old City Hall next door shows that keeping and reusing buildings saves the carbon it would take to build new ones.",
+          "stat": "Reuse beats rebuild for embodied carbon"
+        }
+      ]
+    },
+    {
+      "id": "king-west-heritage",
+      "name": "King Street West",
+      "summary": "Heritage brick blocks on the King St transit corridor",
+      "placeholder": "street",
+      "startYaw": -61,
+      "nadirPatch": 52,
+      "credit": {
+        "photo": "Peter Leth (Flickr), CC BY 2.0",
+        "source": "https://www.flickr.com/photos/peterleth/34472319075/"
+      },
+      "now": {
+        "image": "assets/panoramas/king-west-heritage-now.jpg",
+        "caption": "Today: beautiful heritage buildings, but a grey street built around car lanes, with bare paving and no shade."
+      },
+      "future": {
+        "image": "assets/panoramas/king-west-heritage-2040.jpg",
+        "caption": "2040 concept: streetcars on grass tracks, a protected bike lane, street trees, a small plaza and solar on the old roofs."
+      },
+      "hotspots": [
+        {
+          "era": "now", "category": "transport", "yaw": -96, "pitch": -8,
+          "title": "Transit first",
+          "text": "King St is Toronto's transit priority corridor: streetcars run faster and more reliably.",
+          "stat": "King St corridor: permanent since 2019"
+        },
+        {
+          "era": "now", "category": "issue", "yaw": 85, "pitch": -29,
+          "title": "Paved over",
+          "text": "Almost every surface here is asphalt or concrete. Rain runs straight into the sewers and the street heats up in summer.",
+          "stat": "Hard surfaces = more runoff and heat"
+        },
+        {
+          "era": "both", "category": "info", "yaw": -124, "pitch": 27,
+          "title": "Heritage blocks",
+          "text": "Keeping and retrofitting old brick buildings avoids the carbon it would take to demolish and rebuild them.",
+          "stat": "Reuse beats rebuild for embodied carbon"
+        },
+        {
+          "era": "future", "category": "nature", "yaw": -110, "pitch": -8,
+          "title": "Grass track bed",
+          "text": "Concept: the streetcar tracks sit in grass and wildflowers, as in many European cities.",
+          "stat": "Green tracks soak up rain and cut noise"
+        },
+        {
+          "era": "future", "category": "transport", "yaw": -26, "pitch": -5,
+          "title": "Electric streetcars",
+          "text": "Streetcars already run on electricity. The TTC aims for a fully zero-emission fleet, buses included, by 2040.",
+          "stat": "TTC goal: zero-emission fleet by 2040"
+        },
+        {
+          "era": "future", "category": "transport", "yaw": -48, "pitch": -19,
+          "title": "Protected bike lane",
+          "text": "Concept: a curb-separated, green-painted bike lane, part of the growing Toronto Cycling Network.",
+          "stat": "Toronto Cycling Network Plan"
+        },
+        {
+          "era": "future", "category": "nature", "yaw": -60, "pitch": 17,
+          "title": "Street trees",
+          "text": "Concept: a row of street trees in rain-garden beds shades the sidewalk and holds back storm water.",
+          "stat": "Toronto's goal: 40% tree canopy"
+        },
+        {
+          "era": "future", "category": "energy", "yaw": -93, "pitch": 29,
+          "title": "Solar on old roofs",
+          "text": "Concept: Heritage buildings get solar panels. Buildings are one of Toronto's largest sources of greenhouse gas emissions.",
+          "stat": "TransformTO: net zero by 2040"
+        },
+        {
+          "era": "future", "category": "nature", "yaw": 13, "pitch": 15,
+          "title": "Green wall",
+          "text": "Concept: climbing plants on the blank brick wall cool the building in summer and give birds and pollinators a home.",
+          "stat": "Plants on walls cool the street"
+        },
+        {
+          "era": "future", "category": "people", "yaw": 12, "pitch": -13,
+          "title": "Pocket plaza",
+          "text": "Concept: part of the paved forecourt becomes a small plaza with planters, bike racks and cafe tables.",
+          "stat": "Streets for people, not just parking"
+        }
+      ]
+    },
+    {
+      "id": "union-station",
+      "name": "Union Station train shed",
+      "summary": "Canada's busiest transit hub",
+      "placeholder": "river",
+      "startYaw": 18,
+      "nadirPatch": 22,
+      "credit": {
+        "photo": "Kakurady, CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Panorama_of_the_new_Union_Station_Toronto_trainshed_(33566973616).jpg"
+      },
+      "now": {
+        "image": "assets/panoramas/union-station-now.jpg",
+        "caption": "Today: the restored train shed with its glass atrium. Most GO trains here still run on diesel."
+      },
+      "future": {
+        "image": "assets/panoramas/union-station-2040.jpg",
+        "caption": "2040 concept: electric GO trains every few minutes, a solar glass roof, living columns and a bike and scooter hub."
+      },
+      "hotspots": [
+        {
+          "era": "now", "category": "info", "yaw": 2, "pitch": 37,
+          "title": "Glass atrium",
+          "text": "The renewed train shed opened up the old roof with a glass atrium that lets daylight reach the platforms.",
+          "stat": "Daylight cuts lighting energy"
+        },
+        {
+          "era": "now", "category": "issue", "yaw": 83, "pitch": 7,
+          "title": "Diesel trains",
+          "text": "Most GO Transit trains are pulled by diesel locomotives today. They are far cleaner per rider than cars, but still burn fossil fuel.",
+          "stat": "Most GO trains run on diesel today"
+        },
+        {
+          "era": "future", "category": "energy", "yaw": 2, "pitch": 37,
+          "title": "Solar glass roof",
+          "text": "Concept: the atrium uses glass with built-in solar cells, making power while still letting light through.",
+          "stat": "Concept: the roof powers the station"
+        },
+        {
+          "era": "future", "category": "transport", "yaw": 83, "pitch": 7,
+          "title": "Electric GO trains",
+          "text": "Metrolinx's GO Expansion program is electrifying core GO lines and moving to frequent, two-way, all-day service, so the train is the easy choice.",
+          "stat": "GO Expansion: electric, frequent, all-day"
+        },
+        {
+          "era": "future", "category": "nature", "yaw": 44, "pitch": 30,
+          "title": "Living columns",
+          "text": "Concept: plants climb the steel columns and hang from the roof, softening the space and cleaning the air.",
+          "stat": "Green interiors improve air and comfort"
+        },
+        {
+          "era": "future", "category": "transport", "yaw": -19, "pitch": 3,
+          "title": "Bike and scooter hub",
+          "text": "Concept: secure bike parking and shared e-scooters at the platform make the first and last kilometre of the trip car-free.",
+          "stat": "Train + bike: a full trip without a car"
+        }
+      ]
+    }
+  ]
+}

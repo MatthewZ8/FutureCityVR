@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>FutureCity 2040</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+  <script src="js/placeholder-panorama.js"></script>
+  <script src="js/panorama-loader.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/voice.js"></script>
+  <script src="js/planner.js"></script>
+  <script src="js/app.js"></script>
+</head>
+<body>
+  <div id="loading">
+    <div class="loading-title">FutureCity 2040</div>
+    <div id="loading-text">Loading...</div>
+  </div>
+
+  <div id="hud" class="hidden">
+    <span id="hud-status"></span>
+    <button id="hud-prev" title="Previous place (Left arrow)">&larr;</button>
+    <button id="hud-toggle"></button>
+    <button id="hud-next" title="Next place (Right arrow)">&rarr;</button>
+    <button id="hud-map">Map (M)</button>
+    <span class="hud-hint">Drag to look around - click the glowing markers</span>
+    <span id="hud-credit"></span>
+  </div>
+  <div id="planner" class="hidden">
+    <div class="planner-head">
+      <span class="planner-title">URBAN PLANNER</span>
+      <span id="planner-status"></span>
+    </div>
+    <div id="planner-heard"></div>
+    <div id="planner-reply"></div>
+    <pre id="planner-impact"></pre>
+    <form id="planner-form">
+      <button type="button" id="planner-mic" title="Talk to the planner (V)">Talk (V)</button>
+      <input id="planner-input" autocomplete="off" placeholder="or type: add trees here">
+      <button type="submit">Ask</button>
+    </form>
+  </div>
+  <div id="debug-readout" class="hidden"></div>
+
+  <a-scene
+    futurecity="config: data/locations.json"
+    renderer="antialias: true; foveationLevel: 1"
+    cursor="rayOrigin: mouse"
+    raycaster="objects: .clickable"
+    loading-screen="enabled: false"
+    vr-mode-ui="enabled: true">
+
+    <!-- 360° panoramas: "now" behind, "future" in front and faded in on demand -->
+    <a-sky id="sky-now" radius="500"></a-sky>
+    <a-sky id="sky-future" radius="480" material="transparent: true; opacity: 0"></a-sky>
+    <!-- The planner draws its proposals on this transparent layer (js/planner.js) -->
+    <a-sky id="sky-plan" radius="470" visible="false"></a-sky>
+
+    <!-- Filled in by js/app.js -->
+    <a-entity id="hub"></a-entity>
+    <a-entity id="hotspots"></a-entity>
+    <a-entity id="menu-anchor"></a-entity>
+    <a-entity id="info-card"></a-entity>
+
+    <a-entity id="rig">
+      <!-- look-controls tracks the headset; grab-look handles mouse/touch like Street View -->
+      <a-entity id="camera" camera
+        look-controls="magicWindowTrackingEnabled: false; mouseEnabled: false; touchEnabled: false"
+        grab-look position="0 1.6 0"></a-entity>
+      <a-entity id="left-hand" laser-controls="hand: left"
+        raycaster="objects: .clickable; far: 50; lineColor: #9ff5d0; lineOpacity: 0.7"></a-entity>
+      <a-entity id="right-hand" laser-controls="hand: right"
+        raycaster="objects: .clickable; far: 50; lineColor: #9ff5d0; lineOpacity: 0.7"></a-entity>
+    </a-entity>
+  </a-scene>
+</body>
+</html>

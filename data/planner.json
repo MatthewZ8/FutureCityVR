@@ -1,0 +1,155 @@
+{
+  "speakReplies": true,
+  "greeting": "I'm your urban planner. Tell me what you'd change here, like \"add trees here\", \"put in a bike lane\" or \"make this street car-free\".",
+
+  "aliases": {
+    "nathan-phillips-square": ["nathan phillips", "city hall", "the square"],
+    "king-west-heritage": ["king street", "king street west", "king west", "king"],
+    "union-station": ["union station", "union", "the station", "train station", "train shed"]
+  },
+
+  "interventions": [
+    {
+      "id": "trees",
+      "title": "Shade trees",
+      "category": "nature",
+      "placement": "canopy",
+      "keywords": ["tree", "trees", "shade", "canopy", "forest", "park", "green space", "greenery", "more green", "plants", "planting"],
+      "reply": "I'm planting a row of large shade trees here. Mature trees cool the street on hot days, soak up rain and make people want to linger.",
+      "policy": "Toronto's goal: 40% tree canopy",
+      "impact": { "emissions": -1, "heat": -3, "flooding": -1, "health": 2, "nature": 3 }
+    },
+    {
+      "id": "bike",
+      "title": "Protected bike lane",
+      "category": "transport",
+      "placement": "ground",
+      "keywords": ["bike", "bikes", "bicycle", "cycling", "cycle", "cyclist", "bike lane", "bike parking", "bike share", "scooter", "e scooter"],
+      "reply": "I've marked a protected bike lane, separated from traffic by a curb and planters. When lanes feel safe, far more people choose to ride.",
+      "policy": "Builds out the Toronto Cycling Network Plan",
+      "impact": { "emissions": -2, "heat": 0, "flooding": 0, "health": 3, "nature": 0 }
+    },
+    {
+      "id": "transit",
+      "title": "Transit priority",
+      "category": "transport",
+      "placement": "ground",
+      "keywords": ["transit", "streetcar", "tram", "bus", "buses", "subway", "train", "trains", "rail", "lrt", "ttc", "go train", "public transport", "public transit"],
+      "reply": "Here's a transit-priority lane. Moving more people in less space is the biggest climate win on a busy street, and it gets faster when cars don't block it.",
+      "policy": "TTC goal: zero-emission fleet by 2040",
+      "impact": { "emissions": -3, "heat": 0, "flooding": 0, "health": 1, "nature": 0 }
+    },
+    {
+      "id": "solar",
+      "title": "Solar power",
+      "category": "energy",
+      "placement": "roof",
+      "keywords": ["solar", "solar panel", "panel", "panels", "sun", "renewable", "renewables", "clean energy", "energy", "power", "electricity"],
+      "reply": "I've added solar panels to the roofs and shade canopies here. Making clean power right where it's used supports Toronto's net zero 2040 target.",
+      "policy": "TransformTO: net zero emissions by 2040",
+      "impact": { "emissions": -3, "heat": -1, "flooding": 0, "health": 0, "nature": 0 }
+    },
+    {
+      "id": "greenroof",
+      "title": "Green roofs",
+      "category": "nature",
+      "placement": "roof",
+      "keywords": ["green roof", "living roof", "roof garden", "rooftop garden", "garden on the roof", "plants on the roof"],
+      "reply": "Green roofs here would insulate the buildings, hold back storm water and give pollinators a home high above the street.",
+      "policy": "Toronto requires green roofs on many large new buildings",
+      "impact": { "emissions": -1, "heat": -2, "flooding": -2, "health": 1, "nature": 2 }
+    },
+    {
+      "id": "raingarden",
+      "title": "Rain garden",
+      "category": "water",
+      "placement": "ground",
+      "keywords": ["rain", "rain garden", "flood", "flooding", "floods", "water", "storm", "stormwater", "drainage", "puddle", "sponge"],
+      "reply": "I've sketched a rain garden: planted, slightly sunken ground that soaks up storm water, so less of it floods sewers and basements.",
+      "policy": "Toronto green streets: manage rain where it falls",
+      "impact": { "emissions": 0, "heat": -1, "flooding": -3, "health": 1, "nature": 2 }
+    },
+    {
+      "id": "carfree",
+      "title": "People-first street",
+      "category": "people",
+      "placement": "ground",
+      "keywords": ["car free", "no cars", "remove cars", "pedestrian", "pedestrians", "walk", "walking", "walkable", "traffic", "parking", "plaza", "sidewalk", "patio", "patios", "seating", "benches"],
+      "reply": "Let's give this space back to people: wider sidewalks, benches and patios where cars used to park. Calmer streets are safer and good for local shops.",
+      "policy": "Builds on the King St transit priority corridor (2019)",
+      "impact": { "emissions": -2, "heat": -1, "flooding": 0, "health": 3, "nature": 1 }
+    },
+    {
+      "id": "housing",
+      "title": "Homes near transit",
+      "category": "housing",
+      "placement": "wall",
+      "keywords": ["housing", "homes", "home", "apartment", "apartments", "density", "affordable", "condo", "condos", "residents", "mid rise"],
+      "reply": "I've marked a spot for mid-rise homes above shops. More homes near transit means shorter trips, fewer cars and a livelier street.",
+      "policy": "More homes near transit cuts car trips",
+      "impact": { "emissions": -2, "heat": 0, "flooding": 0, "health": 1, "nature": 0 }
+    },
+    {
+      "id": "ev",
+      "title": "EV charging",
+      "category": "energy",
+      "placement": "ground",
+      "keywords": ["electric car", "electric cars", "ev", "evs", "charging", "charger", "chargers", "electric vehicle", "electric vehicles"],
+      "reply": "Curbside EV charging goes here. Electric cars help, but they work best alongside transit, walking and cycling, not instead of them.",
+      "policy": "Electrifying vehicles is part of TransformTO",
+      "impact": { "emissions": -2, "heat": 0, "flooding": 0, "health": 1, "nature": 0 }
+    },
+    {
+      "id": "cooling",
+      "title": "Heat refuge",
+      "category": "water",
+      "placement": "ground",
+      "keywords": ["heat", "hot", "cool", "cooling", "heatwave", "heat wave", "splash pad", "fountain", "fountains", "misting", "drinking water"],
+      "reply": "For heat waves I'd add shade structures, misting posts and drinking fountains here, so this place stays safe on the hottest days.",
+      "policy": "Heat waves are getting longer in Toronto",
+      "impact": { "emissions": 0, "heat": -3, "flooding": 0, "health": 2, "nature": 0 }
+    },
+    {
+      "id": "pollinators",
+      "title": "Pollinator meadow",
+      "category": "nature",
+      "placement": "ground",
+      "keywords": ["bee", "bees", "bird", "birds", "butterfly", "butterflies", "pollinator", "pollinators", "wildflower", "wildflowers", "meadow", "biodiversity", "wildlife"],
+      "reply": "I've turned this patch into a native wildflower meadow. It feeds bees and butterflies and needs far less mowing and water than lawn.",
+      "policy": "Toronto has a Pollinator Protection Strategy",
+      "impact": { "emissions": 0, "heat": -1, "flooding": -1, "health": 1, "nature": 3 }
+    }
+  ],
+
+  "zones": {
+    "nathan-phillips-square": {
+      "trees":      [[[32, 2], [80, 2], [82, 34], [30, 34]]],
+      "raingarden": [[[46, -6], [76, -5], [80, -27], [48, -31]]],
+      "solar":      [[[74, 5], [104, 5], [104, 17], [74, 17]], [[-35, 18], [-15, 18], [-15, 24], [-35, 24]]],
+      "greenroof":  [[[-38, 9], [12, 9], [12, 16], [-38, 16]]],
+      "cooling":    [[[-60, -4], [-25, -4], [-20, -22], [-65, -22]]],
+      "bike":       [[[-30, -10], [-18, -10], [-4, -40], [-26, -42]]],
+      "pollinators":[[[45, -4], [80, -4], [84, -28], [44, -30]]]
+    },
+    "king-west-heritage": {
+      "trees":      [[[-78, 2], [-5, 2], [-5, 26], [-78, 26]]],
+      "bike":       [[[-72, -14], [-20, -8], [-18, -13], [-70, -27]]],
+      "transit":    [[[-145, -2], [-40, -4], [-40, -10], [-145, -16]]],
+      "carfree":    [[[30, -12], [150, -10], [150, -35], [30, -40]]],
+      "solar":      [[[-105, 25], [-80, 25], [-80, 32], [-105, 32]]],
+      "greenroof":  [[[-105, 25], [-80, 25], [-80, 32], [-105, 32]]],
+      "housing":    [[[8, 18], [32, 18], [32, 40], [8, 40]]],
+      "raingarden": [[[40, -15], [120, -13], [120, -35], [40, -40]]],
+      "pollinators":[[[40, -15], [120, -13], [120, -35], [40, -40]]],
+      "cooling":    [[[-2, -4], [24, -4], [26, -22], [-4, -22]]]
+    },
+    "union-station": {
+      "solar":      [[[-40, 26], [50, 26], [50, 52], [-40, 52]]],
+      "greenroof":  [[[-40, 26], [50, 26], [50, 52], [-40, 52]]],
+      "transit":    [[[62, -6], [112, -6], [112, 16], [62, 16]]],
+      "bike":       [[[-32, -6], [-6, -6], [-6, 12], [-32, 12]]],
+      "trees":      [[[36, -2], [52, -2], [52, 46], [36, 46]]],
+      "cooling":    [[[-5, -10], [30, -10], [34, -30], [-9, -30]]]
+    }
+  }
+}

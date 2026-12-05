@@ -1,0 +1,128 @@
+/* 2D overlays shown in the desktop browser (hidden inside the headset). */
+
+:root { --font: 'Roboto Mono', ui-monospace, Menlo, Consolas, monospace; }
+
+#loading {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: radial-gradient(circle at 50% 40%, #12384a, #050b12 70%);
+  color: #d9f7ea;
+  font: 16px/1.4 var(--font);
+  text-align: center;
+  padding: 24px;
+}
+
+#loading .loading-title {
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+#loading.error #loading-text {
+  color: #ffb4a8;
+  max-width: 640px;
+}
+
+#hud {
+  position: fixed;
+  left: 50%;
+  bottom: 16px;
+  transform: translateX(-50%);
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: calc(100vw - 140px);
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: rgba(5, 15, 22, 0.78);
+  color: #e6f4ef;
+  font: 14px/1.3 var(--font);
+}
+
+#hud button {
+  border: 0;
+  border-radius: 6px;
+  padding: 6px 12px;
+  background: #2a7d4f;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+#hud button:hover { filter: brightness(1.15); }
+#hud #hud-map, #hud #hud-prev, #hud #hud-next { background: #1f3a4a; }
+#hud-status { font-weight: 600; margin-right: 4px; }
+.hud-hint { color: #8fa9b5; font-size: 12px; }
+#hud-credit { flex-basis: 100%; text-align: center; color: #8fa9b5; font-size: 11px; }
+#hud-credit:empty { display: none; }
+#hud-credit a { color: #9fd8c4; }
+
+#debug-readout {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 5;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.75);
+  color: #ffd166;
+  font: 13px/1.3 var(--font);
+}
+
+/* Urban planner box (desktop). In the headset the planner has a 3D panel. */
+#planner {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  z-index: 5;
+  width: min(360px, calc(100vw - 24px));
+  max-height: calc(100vh - 150px);
+  overflow-y: auto;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border-top: 4px solid #5cf0a0;
+  background: rgba(5, 15, 22, 0.86);
+  color: #e6f4ef;
+  font: 13px/1.45 var(--font);
+}
+.planner-head { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.planner-title { color: #5cf0a0; font-weight: 700; letter-spacing: 0.08em; }
+#planner-status { color: #8fa9b5; font-size: 11px; text-align: right; }
+#planner.listening #planner-status { color: #ff6b5c; }
+#planner-heard { color: #ffd166; margin-top: 8px; }
+#planner-heard:empty, #planner-impact:empty { display: none; }
+#planner-reply { margin-top: 6px; }
+#planner-impact { margin: 8px 0 0; color: #9fd8c4; font: 12px/1.4 var(--font); white-space: pre; }
+#planner-form { display: flex; gap: 6px; margin-top: 10px; }
+#planner-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 6px 8px;
+  border: 1px solid #1f3a4a;
+  border-radius: 6px;
+  background: #0b1820;
+  color: #e6f4ef;
+  font: inherit;
+}
+#planner-form button {
+  border: 0;
+  border-radius: 6px;
+  padding: 6px 10px;
+  background: #1f3a4a;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+#planner-form #planner-mic { background: #2a7d4f; }
+#planner.listening #planner-mic { background: #c0392b; }
+
+.hidden { display: none !important; }

@@ -1,0 +1,12 @@
+Equirectangular 360 photos (2:1, ideally 3840x1920 or 4096x2048 JPG).
+
+Current Toronto places (see data/locations.json):
+  nathan-phillips-square-now.jpg   nathan-phillips-square-2040.jpg
+  king-west-heritage-now.jpg       king-west-heritage-2040.jpg
+  union-station-now.jpg            union-station-2040.jpg
+
+originals/  untouched downloads from Wikimedia Commons (credits in README.md)
+ai-work/    the 1920x960 front crops sent to the AI editor, and the edited results
+
+Rebuild a 2040 image from an edit with tools/blend-2040.ps1 (see README.md).
+Any image that is missing is replaced by a generated placeholder.
