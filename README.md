@@ -133,7 +133,8 @@ futurecity-vr/
     ai-work/                 crops sent to the AI editor + edited results
   tools/blend-2040.ps1       blends an edited crop back into a 360 photo
   tools/crop-panorama.ps1    cuts a crop out of a 360 photo for the AI editor
-  tools/roll-panorama.ps1    turns a 360 photo round 180 deg (to edit the back)
+  tools/roll-panorama.ps1    turns a 360 photo round (to edit the back or a join)
+  tools/ground-view.ps1      takes / puts back a top-down view of the ground
   js/app.js                  behaviour: map, locations, era toggle, hotspots, input
   js/components.js           reusable A-Frame bits (Roboto Mono text, buttons, hit areas)
   js/planner.js              voice urban planner: understands requests, draws proposals
@@ -188,6 +189,17 @@ Edit the *same* photo so the toggle lines up perfectly:
      powershell -ExecutionPolicy Bypass -File tools\roll-panorama.ps1 -In rolled-done.jpg -Out assets\panoramas\nathan-phillips-square-2040.jpg
      ```
      (Same numbers for Union Station; King Street West used `-X 99 -Y 266 -Width 2502 -Height 1251`.)
+  5. **Smooth the joins.** Where the front and back edits overlap (about 86 degrees to
+     each side) a plain fade leaves see-through "ghosts". Turn the image so a join
+     is in the middle (`roll-panorama.ps1 -Shift`), crop 180 x 90 degrees around it,
+     ask the AI editor to repaint it as one coherent scene, blend it back, and turn
+     back with `-Shift (imageWidth - shift)`. The Toronto images used shifts 1109
+     and 3115 (King Street West: 281 and 2419), with
+     `-X 960 -Y 587 -Width 1920 -Height 960` (King: `-X 1024 -Y 626 -Width 2048 -Height 1024`).
+  6. **The ground at your feet** is squashed into the bottom band of a 360 photo,
+     where AI editors can't work. `tools\ground-view.ps1 -Extract` makes a normal
+     photo looking straight down; edit that, then `-Apply` maps it back (used for
+     Nathan Phillips Square). A `nadirPatch` disc also hides the very bottom.
 - Pick a photo with a level horizon. A tilted 360 photo makes the edit look wrong.
 - Or paint over it in Photoshop, GIMP or Photopea.
 - Base the changes on your city's real climate or master plan if it has one.
